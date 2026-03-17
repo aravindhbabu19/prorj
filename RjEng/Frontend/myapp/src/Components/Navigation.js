@@ -17,22 +17,22 @@ const Navigation = () => {
             <div class="collapse navbar-collapse" id="ull">
                 <ul class="navbar-nav ms-auto">
                     <Link class='text-decoration-none' to={'/'}>
-                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="">Home</a></li>
+                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="#home">Home</a></li>
                     </Link>
                     <Link class='text-decoration-none ' to={'/About'}>
-                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="">About</a></li>
+                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="#about">About</a></li>
                     </Link>
                     <Link class='text-decoration-none' to={'/Courses'}>
-                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="">Services</a></li>
+                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="#services">Services</a></li>
                     </Link>
                     <Link class='text-decoration-none' to={'/Faculty'}>
-                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="">Projects</a></li>
+                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="#project">Projects</a></li>
                     </Link>
                     {/* <Link class='text-decoration-none' to={'/Gallery'}>
                        <li class="nav-item ms-1 me-5"><a class="nav-link text-dark" href="">Gallery</a></li>
                     </Link> */}
                     <Link class='text-decoration-none' to={'/Contact'}>
-                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="">Contact</a></li>
+                       <li class="nav-item ms-1 me-5"><a class="nav-link " href="#contact">Contact</a></li>
                     </Link>
 
                 </ul>
