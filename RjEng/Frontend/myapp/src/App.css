@@ -1,0 +1,133 @@
+ *{
+  box-sizing: border-box;
+ }
+ body,html{
+  margin: 0;
+  width: 100%;
+  overflow-x: clip;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+ }
+.navi{
+  background-color: rgb(0, 0, 0);
+}
+.nav-link{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+}
+.footer-footer{
+  background-color: black;
+}
+.footer-h4{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+}
+.footer-divider{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+}
+.footer-p{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+   width: 100%;
+}
+.footer-h{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+}
+.footer-img{
+  border-radius: 25px;
+}
+.footer-2{
+  color: rgb(251, 207, 61);
+   font-family: 'Times New Roman', Times, serif;
+}
+.icon12{
+  font-size: 30px;
+  color: rgb(251, 207, 61);
+}
+.map{
+  width: 100%;
+}
+.home-div{
+  background-image: url('./Background/background.jpg');
+  height: 100%;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* background-attachment: fixed; */
+}
+.home-h{
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 60px;
+  color: rgb(245, 186, 67);
+  padding: 140px;
+}
+.home-h1{
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 47px;
+  color: rgb(245, 186, 67);
+}
+.home-p{
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  color: rgb(245, 186, 67);
+}
+.home-div1{
+  background-color: black;
+}
+.home-h2{
+  color:rgb(245, 186, 67) ;
+  font-family: 'Times New Roman', Times, serif;
+}
+.home-para{
+  font-family: 'Times New Roman', Times, serif;
+  color: aliceblue;
+  width: 100%;
+}
+.home-img{
+  height: 300px;
+  width: 100%;
+  border-radius: 150px;
+}
+.icon1{
+  color: rgb(245, 186, 67);
+}
+.home-para1{
+  color: aliceblue;
+  font-family: 'Times New Roman', Times, serif;
+}
+.home-img1{
+  height: 300px;
+  width: 100%;
+  border-radius: 15px;
+}
+.home-h3{
+  color: rgb(245, 186, 67);
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+}
+.home-hr{
+  text-decoration-line: underline;
+  text-decoration-style: solid; 
+  text-decoration-color: rgb(245, 186, 67); 
+  text-underline-position: under;
+}
+.home-para1{
+  color: aliceblue;
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 20px;
+}
+.home-head{
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(245, 186, 67);
+}
+.home-par{
+  font-family: 'Times New Roman', Times, serif;
+  color: aliceblue;
+}
