@@ -17,7 +17,7 @@ const Home = () => {
                     </p>
                 </div>
                 <div class='col-12 col-sm-12 col-md-6 col-lg-6'>
-                    <img src='./Images/img1.jpg' class='home-img mt-5' />
+                    <img src='./Images/img1.jpg' alt='' class='home-img mt-5' />
                 </div>
             </div>
         </div>
